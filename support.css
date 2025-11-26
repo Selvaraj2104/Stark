@@ -1,0 +1,192 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 15px;
+    background-color: rgb(8, 8, 196);
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+nav ul li{
+    list-style: none;
+    font-size: 16px;
+    font-weight:600;
+}
+nav .ul1 li:first-child{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    background-color: white;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav .ul2 li button{
+    background-color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bolder;
+    cursor: pointer;
+}
+nav .ul2 li button a{
+    color: blue;
+}
+
+section .hero{
+    min-height: 60vh;
+    background: linear-gradient(rgb(8, 8, 196),rgb(255, 156, 173));
+    display: flex;
+    align-items: center;
+}
+section .hero .content{
+    width: 520px;
+    margin-left: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+section .hero .content p{
+    color: white;
+    font-size: 22px;
+    line-height: 30px;
+}
+section .hero .content p:first-child{
+    color: rgb(211, 211, 52);
+    letter-spacing: 1px;
+    font-weight: 600;
+    font-size: 18px;
+}
+section .hero .content h1{
+    font-size: 80px;
+    color: white;
+}
+
+section .about{
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 280px;
+}
+section .about ul{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    list-style: none;
+    font-weight: 600;
+    font-size: 18px;
+    color: rgba(41, 40, 40, 0.904);
+}
+section .about .boxes{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+section .about .boxes .box{
+    width: 700px;
+    background-color: rgba(229, 229, 240, 0.967);
+    padding: 30px;
+    border-radius: 10px;
+}
+section .about .boxes h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+section .about .boxes p{
+    font-size: 22px;
+    line-height: 30px;
+}
+
+
+footer{
+    min-height: 117vh;
+    background-color: rgb(3, 46, 72);
+}
+footer a{
+    text-decoration: none;
+    color: white;
+}
+footer .boxes{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 80px 20px;
+    padding: 70px 120px;
+}
+footer .boxes .box{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+footer .boxes .box p{
+    font-weight: 600;
+    line-height: 30px;
+    color: rgb(244, 233, 233);
+    font-size: 18px;
+}
+footer .boxes .box p:first-child{
+    font-weight: bold;
+    color: white;
+}
+
+footer .copyright{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 120px;
+}
+footer .copyright .icons{
+    display: flex;
+    gap: 15px;
+    
+}
+footer .copyright .icons .fa-twitter{
+    color: rgb(70, 193, 233);
+}
+footer .copyright .icons .fa-square-instagram{
+    color: rgb(228, 62, 118);
+}
+footer .copyright .icons .message{
+    color: blue;
+}
+footer .copyright .icons .fa-linkedin-in{
+    color: blue;
+}
+footer .copyright .icons .youtupe{
+    color: red;
+}
+footer .copyright .icons i{
+    font-size: 18px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 10px;
+}  
+footer .copyright .content p{
+    color: rgb(192, 192, 18);
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 18px;
+}
+footer button{
+    font-size: 14px;
+    padding: 10px;
+    font-weight: 500;
+    border-radius: 8px;
+    border: none;
+    float: right;
+    margin-right: 30px;
+}
+footer button span{
+    background-color: blue;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
